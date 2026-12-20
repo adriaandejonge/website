@@ -1,0 +1,28 @@
+/* Mela's pastel world: soft pink, mint, butter and sky, plum outlines, rounded type, scalloped edges. */
+:root{--plum:#5e4470;--plum-soft:#8a6a9a;--pink:#f7c8d8;--pink-pale:#fdeef3;--mint:#cdeedd;--butter:#fff3c4;--sky:#dcecfb;--paper:#fffafc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sky);color:var(--plum);
+  font:17px/1.6 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+.top{background:var(--pink-pale);padding:2.5rem 1.2rem 3.2rem;position:relative}
+/* scalloped lower edge, like the grass and cloud edges in Mela's world */
+.top::after{content:"";position:absolute;left:0;right:0;bottom:-15px;height:16px;
+  background:radial-gradient(circle at 16px 0,var(--pink-pale) 15px,transparent 16px) 0 0/32px 16px repeat-x}
+main{max-width:46rem;margin:0 auto;padding:2rem 1.2rem 1rem}
+header{text-align:center;max-width:46rem;margin:0 auto}
+header img{width:128px;height:128px;border-radius:30px;border:3px solid var(--plum);box-shadow:0 4px 0 var(--pink)}
+h1{font-size:2.1rem;line-height:1.2;margin:1rem 0 .2rem;font-weight:800}
+.sub{font-size:1.15rem;color:var(--plum-soft);margin:0 0 1rem;font-weight:700}
+.lead{font-size:1.15rem;max-width:36rem;margin:0 auto}
+h2{font-size:1.3rem;font-weight:800;margin:2.4rem 0 .5rem;display:inline-block;background:var(--butter);
+  border:2.5px solid var(--plum);border-radius:999px;padding:.1rem 1rem}
+a{color:var(--plum);font-weight:700;text-decoration-color:var(--pink);text-decoration-thickness:3px;text-underline-offset:3px}
+a:hover{text-decoration-color:var(--plum)}
+ul{padding-left:1.3rem}li{margin:.35rem 0}li::marker{color:#e889ad}
+.card{background:var(--paper);border:2.5px solid var(--plum);border-radius:22px;padding:.4rem 1.4rem 1.2rem;box-shadow:0 5px 0 var(--mint)}
+figure{margin:1.6rem 0}
+figure img,.pair img{display:block;width:100%;height:auto;border-radius:18px;border:3px solid var(--plum);box-shadow:0 5px 0 var(--mint)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.6rem 0}
+@media (max-width:560px){.pair{grid-template-columns:1fr}}
+nav{text-align:center;margin:0 0 1.2rem}nav a{margin:0 .7rem}
+footer{text-align:center;font-size:.95rem;color:var(--plum-soft);margin:3rem 0 1rem}
+footer a{margin:0 .7rem}
